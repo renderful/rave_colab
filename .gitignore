@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Local audio, datasets, runs, exports
+audio/
+datasets/
+runs/
+exports/
+*.ckpt
+*.ts
+*.tar
+*.wav
+*.flac
+*.mp3
+*.aiff
+*.aif
+*.ogg
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
